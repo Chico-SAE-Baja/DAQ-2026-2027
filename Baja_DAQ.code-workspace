@@ -1,0 +1,22 @@
+
+{
+    "folders": [
+        {
+            "name": "Main DAQ - Teensy",
+            "path": "firmware/main_daq"
+        },
+        {
+            "name": "Distributed Sensor Nodes",
+            "path": "firmware/sensor_node"
+        },
+        {
+            "name": "Repository",
+            "path": "."
+        }
+    ],
+    "extensions": {
+        "recommendations": [
+            "platformio.platformio-ide"
+        ]
+    }
+}

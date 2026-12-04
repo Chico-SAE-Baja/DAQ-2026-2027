@@ -1,0 +1,7 @@
+{
+    "name": "BajaProtocol",
+    "version": "0.1.0",
+    "description": "Chico State Baja DAQ communication protocol",
+    "frameworks": "*",
+    "platforms": "*"
+}
