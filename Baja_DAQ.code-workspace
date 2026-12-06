@@ -9,6 +9,14 @@
             "path": "firmware/sensor_node"
         },
         {
+            "name": "Base Station",
+            "path": "firmware/base_station"
+        },
+        {
+            "name": "Bench Tests",
+            "path": "firmware/bench_tests"
+        },
+        {
             "name": "Repository",
             "path": "."
         }
