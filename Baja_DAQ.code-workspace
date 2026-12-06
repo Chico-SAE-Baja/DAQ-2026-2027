@@ -14,6 +14,9 @@
             "path": "."
         }
     ],
+    "settings": {
+        "platformio-ide.activateProjectOnTextEditorChange": true
+    },
     "extensions": {
         "recommendations": [
             "platformio.platformio-ide"
