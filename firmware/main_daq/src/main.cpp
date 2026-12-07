@@ -1,18 +1,28 @@
 #include <Arduino.h>
+#include <BajaFS.h>
 
-// put function declarations here:
-int myFunction(int, int);
+BajaFS filesystem;
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  // Set pin modes
+  pinMode(LED_BUILTIN, OUTPUT);
+
+  Serial.begin(115200);
+
+  uint32_t start = millis();
+
+  while (!Serial && millis() - start < 3000) {
+    yield();
+  }
+
+  if (!filesystem.begin()) {
+    Serial.println("SD failed to initialize or not present.");
+    return;
+  }
+
+  Serial.println("SD initialized.");
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
 }
